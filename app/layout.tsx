@@ -19,6 +19,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://nextjs-rendering-guide.vercel.app"),
 
+  verification: {
+    google: "lrzNRgeLN60TXa6RbGaw6AYyKoEBgRJmqPB8zn8ywyQ",
+  },
   title: {
     default: "Next.js Rendering Guide",
     template: "%s | Next.js Rendering Guide",
