@@ -85,7 +85,7 @@ export default function Navbar() {
 
           {/* GitHub */}
           <a
-            href="https://github.com/AvinashKVerma"
+            href="https://github.com/AvinashKVerma/nextjs-rendering-guide"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 rounded-full bg-black px-4 py-2 text-sm font-medium text-white shadow-sm transition hover:scale-105 hover:bg-slate-800 dark:bg-white dark:text-black dark:hover:bg-slate-200"
